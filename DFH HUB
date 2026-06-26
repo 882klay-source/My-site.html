@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DFH HUB | MAXIMA NETWORK</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Ultra-premium Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Plus+Jakarta+Sans:wght@500;700;800&family=Syncopate:wght@700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #020204;
+            overflow-x: hidden;
+        }
+        .cyber-font {
+            font-family: 'Orbitron', sans-serif;
+        }
+        .header-font {
+            font-family: 'Syncopate', sans-serif;
+        }
+        
+        /* Hyper Neon Glare */
+        .neon-glow-fuchsia {
+            box-shadow: 0 0 60px rgba(240, 46, 170, 0.35), inset 0 0 25px rgba(240, 46, 170, 0.15);
+        }
+        .text-glow-fuchsia {
+            text-shadow: 0 0 15px rgba(240, 46, 170, 0.8), 0 0 30px rgba(168, 85, 247, 0.4);
+        }
+        
+        /* Deep Dimension Cyber Grid */
+        .grid-mesh-stream {
+            background-size: 60px 60px;
+            background-image: 
+                linear-gradient(to right, rgba(240, 46, 170, 0.04) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(168, 85, 247, 0.04) 1px, transparent 1px);
+            transform: perspective(500px) rotateX(25deg);
+            transform-origin: top;
+        }
+
+        /* Ultimate Premium Glass Panel */
+        .mainframe-panel {
+            background: linear-gradient(135deg, rgba(18, 10, 36, 0.75) 0%, rgba(4, 3, 8, 0.95) 100%);
+            backdrop-filter: blur(30px);
+            border: 1px solid rgba(240, 46, 170, 0.15);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+        }
+        .mainframe-panel:hover {
+            border-color: rgba(240, 46, 170, 0.5);
+            box-shadow: 0 0 45px rgba(240, 46, 170, 0.25);
+        }
+
+        /* Custom Cut-out Geometric Elements */
+        .clip-chassis {
+            clip-path: polygon(0 0, 95% 0, 100% 8%, 100% 100%, 5% 100%, 0 92%);
+        }
+    </style>
+</head>
+<body class="text-gray-200 antialiased selection:bg-fuchsia-600 selection:text-white">
+
+    <!-- MAX OVERSIZED BACKGROUND LAYERS -->
+    <div class="fixed inset-0 grid-mesh-stream pointer-events-none z-0 opacity-80"></div>
+    <div class="fixed top-[-15%] left-[-15%] w-[1000px] h-[1000px] bg-fuchsia-600/10 rounded-full blur-[200px] pointer-events-none z-0"></div>
+    <div class="fixed bottom-[-15%] right-[-15%] w-[1000px] h-[1000px] bg-purple-600/10 rounded-full blur-[200px] pointer-events-none z-0"></div>
+
+    <!-- TITAN HUD HEADER NAVIGATION -->
+    <nav class="sticky top-0 z-50 w-full mainframe-panel border-b border-fuchsia-500/10 py-6 px-6 md:px-20 flex items-center justify-between">
+        <div class="flex items-center space-x-6">
+            <!-- Premium Dynamic Core Node -->
+            <div class="relative w-16 h-16 bg-gradient-to-tr from-fuchsia-600 via-purple-700 to-indigo-500 rounded-2xl flex items-center justify-center neon-glow-fuchsia group cursor-pointer transition-all duration-500 hover:scale-105">
+                <div class="absolute inset-0.5 bg-[#020204] rounded-[14px] flex items-center justify-center">
+                    <i class="fa-solid fa-microchip text-fuchsia-500 text-3xl drop-shadow-[0_0_12px_rgba(240,46,170,0.85)]"></i>
+                </div>
+            </div>
+            <div class="flex flex-col">
+                <span class="header-font text-white font-black text-3xl tracking-wider leading-none">DFH <span class="text-fuchsia-500 text-glow-fuchsia">HUB</span></span>
+                <span class="cyber-font text-[11px] tracking-[0.45em] uppercase text-fuchsia-400 font-extrabold mt-2">AI LUAU ENGINE MAINFRAME</span>
+            </div>
+        </div>
+        
+        <!-- Large Scale Center HUD Tabs -->
+        <div class="hidden xl:flex items-center space-x-2 bg-black/70 border border-fuchsia-500/20 rounded-2xl p-2 text-xs uppercase tracking-widest font-black">
+            <a href="#home" class="text-white bg-fuchsia-600/20 border border-fuchsia-500/40 px-8 py-3.5 rounded-xl transition">SYSTEM OVERVIEW</a>
+            <a href="#why-choose-us" class="hover:text-white hover:bg-white/5 px-8 py-3.5 rounded-xl transition duration-200">PERFORMANCE CAPABILITIES</a>
+            <a href="#products" class="hover:text-white hover:bg-white/5 px-8 py-3.5 rounded-xl transition duration-200">AI MODULE MANIFEST</a>
+            <a href="#how-to-buy" class="hover:text-white hover:bg-white/5 px-8 py-3.5 rounded-xl transition duration-200">SECURE PORTAL</a>
+        </div>
+
+        <div class="flex items-center space-x-4">
+            <a href="#how-to-buy" class="cyber-font uppercase tracking-widest bg-gradient-to-r from-fuchsia-600 to-purple-600 hover:from-fuchsia-500 hover:to-purple-500 text-white font-black text-sm px-10 py-4.5 rounded-2xl shadow-2xl shadow-fuchsia-600/40 border-t border-fuchsia-300/40 transition-all duration-300 transform hover:scale-105">
+                INITIALIZE TERMINAL ACCESS
+            </a>
+        </div>
+    </nav>
+
+    <!-- MAXIMA HERO TERMINAL ENGINE -->
+    <header id="home" class="relative z-20 pt-36 pb-28 px-6 text-center max-w-7xl mx-auto">
+        <!-- Live System Telemetry Banner -->
+        <div class="inline-flex flex-wrap justify-center items-center gap-4 bg-black/90 border-2 border-fuchsia-500/40 px-8 py-4 rounded-2xl text-xs sm:text-sm font-black tracking-widest text-gray-400 mb-14 shadow-[0_0_40px_rgba(0,0,0,0.8)]">
+            <span class="flex items-center text-emerald-400 uppercase gap-3">
+                <span class="w-3 h-3 rounded-full bg-emerald-500 animate-ping"></span>
+                AI GENERATOR FRAMEWORK: OPERATIONAL
+            </span>
+            <span class="text-fuchsia-900 hidden sm:inline">|</span>
+            <span class="text-fuchsia-400 uppercase">LUAU SECURITY BYPASS: 100% SECURE</span>
+            <span class="text-fuchsia-900 hidden sm:inline">|</span>
+            <span class="text-white font-mono uppercase">v4.5.26_LIVE</span>
+        </div>
+        
+        <!-- Titan Scaling Typography titles -->
+        <h1 class="cyber-font text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-black text-white tracking-tighter uppercase leading-none mb-10">
+            STOP LOSING.<br>
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-fuchsia-400 via-purple-500 to-indigo-400 text-glow-fuchsia">START WINNING.</span>
+        </h1>
+        
+        <p class="text-gray-400 text-base sm:text-lg md:text-xl leading-relaxed mb-20 max-w-5xl mx-auto border-t border-b border-fuchsia-500/20 bg-fuchsia-950/[0.03] py-12 px-8 sm:px-16 rounded-3xl backdrop-blur-md shadow-inner">
+            DFH Hub brings you the ultimate, next-generation Roblox scripting experience, entirely powered by our elite AI generator technology. Built explicitly for dominant gameplay, the DFH AI generator instantly codes, optimizes, and delivers high-performance Luau scripts customized for your favorite Roblox games. Whether you are looking to completely break server leaderboards or run premium UI systems smoothly on mobile or PC executors, DFH Hub does the heavy lifting for you. Stop wasting hours trying to find broken, outdated text configs—our smart AI architecture constantly updates to ensure maximum execution stability, zero crashes, and fully undetected script behavior across every title we support.
+        </p>
+
+        <!-- Huge Command Elements -->
+        <div class="flex flex-col sm:flex-row justify-center items-center gap-6 max-w-3xl mx-auto">
+            <a href="#products" class="cyber-font w-full bg-fuchsia-600 hover:bg-fuchsia-500 text-white font-black tracking-widest uppercase text-base sm:text-lg px-12 py-6 rounded-2xl shadow-2xl shadow-fuchsia-600/40 transition duration-300 flex items-center justify-center space-x-4 border-b-4 border-fuchsia-800">
+                <i class="fa-solid fa-terminal text-xl"></i>
+                <span>DEPLOY PREMIUM EXPLOITS</span>
+            </a>
+            <a href="#how-to-buy" class="cyber-font w-full bg-transparent hover:bg-fuchsia-500/10 text-fuchsia-400 hover:text-fuchsia-300 border-2 border-fuchsia-500/30 font-black tracking-widest uppercase text-base sm:text-lg px-12 py-6 rounded-2xl transition duration-300 flex items-center justify-center space-x-2">
+                <span>CONNECT SECURE GATEWAY</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- SYSTEM MATRIX SPECIFICATIONS -->
+    <section id="why-choose-us" class="relative z-20 px-6 max-w-7xl mx-auto py-20">
+        <div class="text-center mb-24">
+            <div class="cyber-font text-fuchsia-500 font-black uppercase tracking-[0.55em] text-sm mb-4">MAXIMA SYSTEMS ANALYSIS</div>
+            <h2 class="header-font text-3xl sm:text-4xl md:text-5xl font-black text-white uppercase tracking-tight">WHY CHOOSE DFH HUB?</h2>
+            <div class="w-40 h-1.5 bg-gradient-to-r from-fuchsia-600 to-purple-600 mx-auto mt-6 rounded-full shadow-[0_0_25px_rgba(240,46,170,1)]"></div>
+            <p class="text-gray-400 max-w-3xl mx-auto mt-8 text-base sm:text-lg leading-relaxed">
+                Experience unmatched execution power with prices that actually respect your wallet. While other script hubs overcharge for basic, unoptimized scripts, DFH Hub is completely lowering the prices across our entire store to give every gamer access to premium Luau executor packs.
+            </p>
+        </div>
+
+        <!-- Super Large Core Value Units -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-10">
+            <!-- Feature Block 1 -->
+            <div class="mainframe-panel p-12 rounded-3xl transition duration-300 relative group overflow-hidden flex flex-col justify-between">
+                <div class="absolute -right-16 -top-16 w-48 h-48 bg-fuchsia-600/10 rounded-full blur-3xl group-hover:bg-fuchsia-600/20 transition"></div>
+                <div>
+                    <div class="w-20 h-20 bg-fuchsia-500/10 border-2 border-fuchsia-500/30 text-fuchsia-400 rounded-2xl flex items-center justify-center text-3xl mb-10 shadow-2xl shadow-black">
+                        <i class="fa-solid fa-percent"></i>
+                    </div>
+                    <h3 class="cyber-font text-white font-black text-2xl mb-5 tracking-wide uppercase">Lowest Prices Around</h3>
+                    <p class="text-gray-400 text-sm sm:text-base leading-relaxed">
+                        Premium, feature-rich Roblox script packs starting at a fraction of what competitors charge. We eliminated arbitrary markups to give everyone elite, uninterrupted gameplay advantages.
+                    </p>
+                </div>
+                <div class="mt-10 pt-5 border-t border-fuchsia-500/10 text-xs font-mono text-fuchsia-400/50 uppercase tracking-widest">SYS_PROT // PRICE_STRUCTURE_MINIMAL</div>
+            </div>
+
+            <!-- Feature Block 2 -->
+            <div class="mainframe-panel p-12 rounded-3xl transition duration-300 relative group overflow-hidden flex flex-col justify-between">
+                <div class="absolute -right-16 -top-16 w-48 h-48 bg-fuchsia-600/10 rounded-full blur-3xl group-hover:bg-fuchsia-600/20 transition"></div>
+                <div>
+                    <div class="w-20 h-20 bg-fuchsia-500/10 border-2 border-fuchsia-500/30 text-fuchsia-400 rounded-2xl flex items-center justify-center text-3xl mb-10 shadow-2xl shadow-black">
+                        <i class="fa-solid fa-truck-ramp-box"></i>
+                    </div>
+                    <h3 class="cyber-font text-white font-black text-2xl mb-5 tracking-wide uppercase">Instant Hand-Delivery</h3>
+                    <p class="text-gray-400 text-sm sm:text-base leading-relaxed">
+                        No waiting around for automated system lag. Grab your packs immediately through our streamlined, peer-to-peer setup managed instantly by live operational technicians.
+                    </p>
+                </div>
+                <div class="mt-10 pt-5 border-t border-fuchsia-500/10 text-xs font-mono text-fuchsia-400/50 uppercase tracking-widest">SYS_PROT // FULFILLMENT_IMMEDIATE</div>
+            </div>
+
+            <!-- Feature Block 3 -->
+            <div class="mainframe-panel p-12 rounded-3xl transition duration-300 relative group overflow-hidden flex flex-col justify-between">
+                <div class="absolute -right-16 -top-16 w-48 h-48 bg-fuchsia-600/10 rounded-full blur-3xl group-hover:bg-fuchsia-600/20 transition"></div>
+                <div>
+                    <div class="w-20 h-20 bg-fuchsia-500/10 border-2 border-fuchsia-500/30 text-fuchsia-400 rounded-2xl flex items-center justify-center text-3xl mb-10 shadow-2xl shadow-black">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3 class="cyber-font text-white font-black text-2xl mb-5 tracking-wide uppercase">100% Secure Payments</h3>
+                    <p class="text-gray-400 text-sm sm:text-base leading-relaxed">
+                        We keep things clean and simple—Cash App payments only to ensure swift, direct transactions without complicated card processing errors or backing telemetry leakage.
+                    </p>
+                </div>
+                <div class="mt-10 pt-5 border-t border-fuchsia-500/10 text-xs font-mono text-fuchsia-400/50 uppercase tracking-widest">SYS_PROT // TUNNEL_CASHAPP_VERIFIED</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PREMIUM HARDWARE STOREFRONT / TOP ROBLOX TITLES -->
+    <section id="products" class="relative z-20 px-6 max-w-7xl mx-auto py-24">
+        <div class="flex items-center space-x-3 bg-fuchsia-950/60 border-2 border-fuchsia-500/50 px-6 py-2.5 rounded-full text-xs font-black text-fuchsia-400 mb-6 w-fit mx-auto tracking-widest uppercase shadow-2xl shadow-black">
+            <i class="fa-solid fa-server text-xs text-glow-fuchsia animate-pulse"></i>
+            <span>ELITE MODULE CORES</span>
+        </div>
+        <h2 class="header-font text-3xl sm:text-4xl md:text-5xl font-black text-white text-center mb-28 uppercase tracking-tight">AI GENERATED ROBLOX MODULES</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+            
+            <!-- BLOCKS FRUIT PREMIUM BOX MOCKUP -->
+            <div class="bg-[#0c0a12] rounded-[32px] border-2 border-fuchsia-500/10 overflow-hidden flex flex-col justify-between group hover:border-fuchsia-500/50 transition duration-300 shadow-[0_30px_70px_rgba(0,0,0,0.8)]">
+                <!-- Massive Aspect Presentation Zone -->
+                <div class="bg-gradient-to-b from-fuchsia-950/40 via-[#060509] to-[#0c0a12] p-12 flex items-center justify-center relative aspect-square overflow-hidden border-b border-white/5">
+                    <div class="absolute inset-0 bg-fuchsia-500/[0.03] grid-mesh-stream"></div>
+                    
+                    <!-- Premium Collector's Hardware Case Matrix Design Template -->
+                    <div class="w-44 h-64 bg-[#030305] border-2 border-fuchsia-500 rounded-2xl shadow-[0_35px_70px_rgba(0,0,0,0.95)] flex flex-col justify-between p-6 transform -rotate-6 group-hover:rotate-0 group-hover:scale-110 transition-all duration-500 relative overflow-hidden">
+                        <!-- Holographic Accent Tape Overlays -->
+                        <div class="absolute top-0 right-0 w-16 h-[4px] bg-gradient-to-r from-fuchsia-500 to-purple-500 shadow-[0_0_15px_rgba(240,46,170,1)]"></div>
+                        <div class="absolute -left-10 top-8 w-32 h-[1px] bg-fuchsia-500/20 rotate-45"></div>
+                        
+                        <div class="flex justify-between items-center z-10">
+                            <span class="cyber-font text-[9px] font-black text-fuchsia-400 tracking-[0.2em]">DFH CORE SYSTEM</span>
+                            <i class="fa-solid fa-citrus text-sm text-fuchsia-400 animate-spin"></i>
+                        </div>
+                        <div class="my-auto text-center z-10">
+                            <h4 class="cyber-font text-white font-black text-2xl tracking-tighter leading-none mb-2">BLOX FRUITS</h4>
+                            <span class="text-[8px] tracking-[0.35em] font-black text-fuchsia-500 bg-fuchsia-500/10 px-3 py-1 rounded-full uppercase inline-block">AUTO-FARM PRO</span>
+                        </div>
+                        <div class="border-t border-fuchsia-500/20 pt-4 flex justify-between items-center text-[8px] font-mono font-bold z-10 text-gray-500">
+                            <span>REVISION 4.2</span>
+                            <span class="text-emerald-400 text-glow-fuchsia">BYPASS ON</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Box Metadata Text Block -->
+                <div class="p-10 bg-[#09070e]">
+                    <span class="text-xs tracking-[0.25em] font-black text-fuchsia-500 uppercase block mb-2">AUTOMATED RPG SUITE</span>
+                    <h3 class="cyber-font text-white font-black text-2xl tracking-wide mb-6">Blox Fruits Elite AI System</h3>
+                    <div class="flex items-center justify-between border-t border-fuchsia-500/10 pt-8">
+                        <div>
+                            <p class="text-[10px] font-bold text-gray-500 tracking-widest uppercase">LICENSING FROM</p>
+                            <span class="cyber-font text-3xl font-black text-white">$9.99<span class="text-base text-fuchsia-500 font-bold ml-0.5">+</span></span>
+                        </div>
+                        <a href="#how-to-buy" class="cyber-font uppercase tracking-widest bg-fuchsia-600 hover:bg-fuchsia-500 text-white font-black text-xs sm:text-sm px-8 py-4.5 rounded-xl transition duration-200 shadow-lg shadow-fuchsia-900/60 border-t border-fuchsia-400/30">
+                            ACQUIRE CORE
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BEDWARS PREMIUM BOX MOCKUP -->
+            <div class="bg-[#0c0a12] rounded-[32px] border-2 border-fuchsia-500/10 overflow-hidden flex flex-col justify-between group hover:border-fuchsia-500/50 transition duration-300 shadow-[0_30px_70px_rgba(0,0,0,0.8)]">
+                <!-- Massive Aspect Presentation Zone -->
+                <div class="bg-gradient-to-b from-fuchsia-950/40 via-[#060509] to-[#0c0a12] p-12 flex items-center justify-center relative aspect-square overflow-hidden border-b border-white/5">
+                    <div class="absolute inset-0 bg-fuchsia-500/[0.03] grid-mesh-stream"></div>
+                    
+                    <!-- Premium Collector's Hardware Case Matrix Design Template -->
+                    <div class="w-44 h-64 bg-[#030305] border-2 border-fuchsia-500 rounded-2xl shadow-[0_35px_70px_rgba(0,0,0,0.95)] flex flex-col justify-between p-6 transform rotate-6 group-hover:rotate-0 group-hover:scale-110 transition-all duration-500 relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-16 h-[4px] bg-gradient-to-r from-fuchsia-500 to-purple-500 shadow-[0_0_15px_rgba(240,46,170,1)]"></div>
+                        <div class="absolute -left-10 top-8 w-32 h-[1px] bg-fuchsia-500/20 rotate-45"></div>
+                        
+                        <div class="flex justify-between items-center z-10">
+                            <span class="cyber-font text-[9px] font-black text-fuchsia-400 tracking-[0.2em]">DFH CORE SYSTEM</span>
+                            <i class="fa-solid fa-bed text-sm text-fuchsia-400 animate-pulse"></i>
+                        </div>
+                        <div class="my-auto text-center z-10">
+                            <h4 class="cyber-font text-white font-black text-2xl tracking-tighter leading-none mb-2">BEDWARS</h4>
+                            <span class="text-[8px] tracking-[0.35em] font-black text-fuchsia-500 bg-fuchsia-500/10 px-3 py-1 rounded-full uppercase inline-block">COMBAT SUITE</span>
+                        </div>
+                        <div class="border-t border-fuchsia-500/20 pt-4 flex justify-between items-center text-[8px] font-mono font-bold z-10 text-gray-500">
+                            <span>REVISION 3.8</span>
+                            <span class="text-emerald-400 text-glow-fuchsia">BYPASS ON</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Box Metadata Text Block -->
+                <div class="p-10 bg-[#09070e]">
+                    <span class="text-xs tracking-[0.25em] font-black text-fuchsia-500 uppercase block mb-2">WORLD STRATEGY COMBAT</span>
+                    <h3 class="cyber-font text-white font-black text-2xl tracking-wide mb-6">BedWars Tactical Combat Matrix</h3>
+                    <div class="flex items-center justify-between border-t border-fuchsia-500/10 pt-8">
+                        <div>
+                            <p class="text-[10px] font-bold text-gray-500 tracking-widest uppercase">LICENSING FROM</p>
+                            <span class="cyber-font text-3xl font-black text-white">$7.49<span class="text-base text-fuchsia-500 font-bold ml-0.5">+</span></span>
+                        </div>
+                        <a href="#how-to-buy" class="cyber-font uppercase tracking-widest bg-fuchsia-600 hover:bg-fuchsia-500 text-white font-black text-xs sm:text-sm px-8 py-4.5 rounded-xl transition duration-200 shadow-lg shadow-fuchsia-900/60 border-t border-fuchsia-400/30">
+                            ACQUIRE CORE
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ARSENAL PREMIUM BOX MOCKUP -->
+            <div class="bg-[#0c0a12] rounded-[32px] border-2 border-fuchsia-500/10 overflow-hidden flex flex-col justify-between group hover:border-fuchsia-500/50 transition duration-300 shadow-[0_30px_70px_rgba(0,0,0,0.8)]">
+                <!-- Massive Aspect Presentation Zone -->
+                <div class="bg-gradient-to-b from-fuchsia-950/40 via-[#060509] to-[#0c0a12] p-12 flex items-center justify-center relative aspect-square overflow-hidden border-b border-white/5">
+                    <div class="absolute inset-0 bg-fuchsia-500/[0.03] grid-mesh-stream"></div>
+                    
+                    <!-- Premium Collector's Hardware Case Matrix Design Template -->
+                    <div class="w-44 h-64 bg-[#030305] border-2 border-fuchsia-500 rounded-2xl shadow-[0_35px_70px_rgba(0,0,0,0.95)] flex flex-col justify-between p-6 transform -rotate-2 group-hover:rotate-0 group-hover:scale-110 transition-all duration-500 relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-16 h-[4px] bg-gradient-to-r from-fuchsia-500 to-purple-500 shadow-[0_0_15px_rgba(240,46,170,1)]"></div>
+                        <div class="absolute -left-10 top-8 w-32 h-[1px] bg-fuchsia-500/20 rotate-45"></div>
+                        
+                        <div class="flex justify-between items-center z-10">
+                            <span class="cyber-font text-[9px] font-black text-fuchsia-400 tracking-[0.2em]">DFH CORE SYSTEM</span>
+                            <i class="fa-solid fa-gun text-sm text-fuchsia-400"></i>
+                        </div>
+                        <div class="my-auto text-center z-10">
+                            <h4 class="cyber-font text-white font-black text-2xl tracking-tighter leading-none mb-2">ARSENAL</h4>
+                            <span class="text-[8px] tracking-[0.35em] font-black text-fuchsia-500 bg-fuchsia-500/10 px-3 py-1 rounded-full uppercase inline-block">AIMBOT CORE</span>
+                        </div>
+                        <div class="border-t border-fuchsia-500/20 pt-4 flex justify-between items-center text-[8px] font-mono font-bold z-10 text-gray-500">
+                            <span>REVISION 1.5</span>
+                            <span class="text-emerald-400 text-glow-fuchsia">BYPASS ON</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Box Metadata Text Block -->
+                <div class="p-10 bg-[#09070e]">
+                    <span class="text-xs tracking-[0.25em] font-black text-fuchsia-500 uppercase block mb-2">FPS TARGET MANAGEMENT</span>
+                    <h3 class="cyber-font text-white font-black text-2xl tracking-wide mb-6">Arsenal Perfect Aimbot Suite</h3>
+                    <div class="flex items-center justify-between border-t border-fuchsia-500/10 pt-8">
+                        <div>
+                            <p class="text-[10px] font-bold text-gray-500 tracking-widest uppercase">LICENSING FROM</p>
+                            <span class="cyber-font text-3xl font-black text-white">$4.99<span class="text-base text-fuchsia-500 font-bold ml-0.5">+</span></span>
+                        </div>
+                        <a href="#how-to-buy" class="cyber-font uppercase tracking-widest bg-fuchsia-600 hover:bg-fuchsia-500 text-white font-black text-xs sm:text-sm px-8 py-4.5 rounded-xl transition duration-200 shadow-lg shadow-fuchsia-900/60 border-t border-fuchsia-400/30">
+                            ACQUIRE CORE
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- TITAN CHASSIS TERMINAL OUTPOST / HOW TO BUY -->
+    <section id="how-to-buy" class="relative z-20 px-6 max-w-6xl mx-auto py-24 mb-36">
+        <!-- Giant Cutting-Edge Structural Panel Array Layout -->
+        <div class="mainframe-panel clip-chassis p-12 sm:p-20 lg:p-28 text-center relative overflow-hidden border-2 border-fuchsia-500/40 shadow-[0_0_120px_rgba(240,46,170,0.25)]">
+            <div class="absolute inset-0 bg-gradient-to-tr from-fuchsia-900/20 via-transparent to-transparent pointer-events-none"></div>
+            
+            <!-- Terminal Readout Visual Elements -->
+            <div class="absolute top-8 left-10 text-left text-[9px] font-mono text-fuchsia-500/40 hidden lg:block leading-relaxed select-none">
+                &gt; SECURE P2P DISTRIBUTION HUB LOADED...<br>
+                &gt; HANDOFF METHODOLOGY: DISCORD SUPPORT CHANNELS<br>
+                &gt; TRANSACTION TARGET: SWIFT DIRECT CASH APP TUNNELING
+            </div>
+
+            <div class="w-24 h-24 bg-fuchsia-500/10 border-2 border-fuchsia-500/40 text-fuchsia-400 rounded-3xl flex items-center justify-center text-5xl mx-auto mb-10 shadow-2xl shadow-black">
+                <i class="fa-solid fa-cloud-arrow-down animate-bounce"></i>
+            </div>
+            
+            <h2 class="cyber-font text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black text-white mb-8 tracking-widest uppercase">📥 HOW TO BUY</h2>
+            <p class="text-gray-300 text-base sm:text-lg md:text-xl lg:text-2xl mb-14 max-w-4xl mx-auto leading-relaxed">
+                Scroll down, tap the purple <strong class="text-fuchsia-400 text-glow-fuchsia">"Buy via Cash App (Join Discord)"</strong> button, and it will slide you straight into our server. Open a high-priority support ticket, and our operational squad will route your script pack instantly!
+            </p>
+
+            <!-- GIGANTIC GLOWING CALL TO ACTION ROUTING TARGET -->
+            <a href="YOUR_DISCORD_INVITE_LINK_HERE" target="_blank" class="cyber-font uppercase tracking-widest inline-flex items-center space-x-6 bg-gradient-to-r from-fuchsia-600 via-purple-600 to-indigo-600 hover:from-fuchsia-500 hover:to-purple-500 text-white font-black text-base sm:text-xl px-16 py-7 rounded-2xl shadow-[0_0_60px_rgba(240,46,170,0.65)] transition duration-300 transform hover:-translate-y-2 border-t-2 border-fuchsia-300/50">
+                <i class="fa-brands fa-discord text-3xl sm:text-4xl"></i>
+                <span>Buy via Cash App (Join Discord)</span>
+            </a>
+            
+            <!-- Technical Protection Verification Rows -->
+            <div class="mt-14 flex flex-wrap justify-center items-center gap-6 sm:gap-10 text-gray-500 text-xs sm:text-sm font-black uppercase tracking-[0.25em]">
+                <div class="flex items-center space-x-3">
+                    <i class="fa-solid fa-lock text-fuchsia-500 text-base"></i>
+                    <span>CASH APP TUNNEL SECURED</span>
+                </div>
+                <span class="text-fuchsia-950 hidden sm:inline">|</span>
+                <div class="flex items-center space-x-3">
+                    <i class="fa-solid fa-user-shield text-fuchsia-500 text-base"></i>
+                    <span>IMMUTABLE P2P TRANSFERS</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAX TERMINAL FOOTER SYSTEM -->
+    <footer class="relative z-20 border-t-2 border-fuchsia-500/10 bg-[#010102] py-14 px-6 sm:px-20 text-xs text-gray-500">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-10 font-mono">
+            <div class="flex items-center space-x-5">
+                <div class="w-3.5 h-3.5 rounded-full bg-fuchsia-500 shadow-[0_0_15px_rgba(240,46,170,1)] animate-pulse"></div>
+                <p class="text-gray-400 font-bold">&copy; 2026 DFH HUB. Powered explicitly via premium artificial intelligence networks.</p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-8 uppercase tracking-[0.25em] text-[11px] font-black">
+                <a href="#" class="hover:text-fuchsia-400 text-glow-fuchsia transition">NETWORK STATUS</a>
+                <a href="#" class="hover:text-fuchsia-400 text-glow-fuchsia transition">SECURITY CORES</a>
+                <a href="#" class="hover:text-fuchsia-400 text-glow-fuchsia transition">MAINFRAME TERMINAL</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
